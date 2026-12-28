@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Tính lương gross net 2027 và thuế thưởng Tết | Lương Net</title>
+<meta name="description" content="Đổi lương gross sang net và ngược lại theo biểu thuế 5 bậc, xem thưởng Tết còn lại bao nhiêu sau thuế. Có từng dòng để đối chiếu phiếu lương.">
+<link rel="canonical" href="https://hiennguyen-tth.github.io/luong-net/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="Lương Net">
+<meta property="og:title" content="Lương về tay bao nhiêu, thưởng Tết còn lại mấy phần?">
+<meta property="og:description" content="Đổi lương gross sang net và ngược lại theo biểu thuế 5 bậc, xem thưởng Tết còn lại bao nhiêu sau thuế. Có từng dòng để đối chiếu phiếu lương.">
+<meta property="og:url" content="https://hiennguyen-tth.github.io/luong-net/">
+<meta property="og:image" content="https://hiennguyen-tth.github.io/luong-net/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lương Net: biểu thuế 5 bậc vẽ thành bậc thang, phần tô màu là tiền thuế">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#DCEBE1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Cpath d='M3 29V23h7v-6h7v-7h6V3h6v26z' fill='%233A55B4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Lương Net",
+  "url": "https://hiennguyen-tth.github.io/luong-net/",
+  "description": "Đổi lương gross sang net và ngược lại theo biểu thuế 5 bậc, xem thưởng Tết còn lại bao nhiêu sau thuế. Có từng dòng để đối chiếu phiếu lương.",
+  "inLanguage": "vi",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "isAccessibleForFree": true,
+  "offers": {
+   "@type": "Offer",
+   "price": "0",
+   "priceCurrency": "VND"
+  },
+  "author": {
+   "@type": "Person",
+   "name": "Nguyễn Văn Hiền"
+  },
+  "dateModified": "2026-12-28"
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "vi",
+  "mainEntity": [
+   {
+    "@type": "Question",
+    "name": "Thưởng Tết có bị trừ bảo hiểm không?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Không. Tiền thưởng, kể cả lương tháng 13 trả dưới dạng thưởng, không tính vào tiền lương đóng BHXH, BHYT, BHTN. Khoản này chỉ chịu thuế thu nhập cá nhân, cộng chung với lương của tháng nhận tiền."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Vì sao thưởng Tết bị trừ thuế nhiều vậy, có lấy lại được không?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Vì công ty phải cộng thưởng vào lương tháng đó rồi tính theo biểu thuế tháng, nên thu nhập nhảy lên bậc cao. Khi quyết toán, thuế được tính lại trên cả năm và phần trừ dư có thể được hoàn hoặc bù trừ. Việc này không tự động: bạn cần ủy quyền cho công ty quyết toán, nếu đủ điều kiện, hoặc tự làm hồ sơ."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Thưởng trả tháng 12 và trả tháng 1 khác nhau thế nào?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Thu nhập được tính vào năm bạn nhận tiền. Thưởng nhận trong tháng 12/2026 thuộc kỳ quyết toán 2026, nhận trong tháng 1 hoặc tháng 2/2027 thuộc kỳ 2027. Thuế bị trừ ngay trong tháng thì tính theo cùng một biểu."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Chọn vùng lương nào cho đúng?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Chọn vùng nơi công ty hoặc chi nhánh bạn làm việc hoạt động, theo danh mục kèm nghị định lương tối thiểu. Trong công cụ này, vùng chỉ làm thay đổi mức trần đóng BHTN, tức là chỉ khác kết quả khi lương đóng bảo hiểm cao hơn 20 lần lương tối thiểu vùng."
+    }
+   },
+   {
+    "@type": "Question",
+    "name": "Vì sao kết quả lệch với phiếu lương của tôi?",
+    "acceptedAnswer": {
+     "@type": "Answer",
+     "text": "Thường do công ty đóng bảo hiểm trên mức lương khác lương gross, do có phụ cấp được miễn thuế, tiền làm thêm giờ, đoàn phí hoặc khoản khấu trừ khác. Hãy so từng dòng để tìm chỗ lệch. Nếu chỉ lệch vài đồng thì là do cách làm tròn."
+    }
+   }
+  ]
+ }
+]
+</script>
+</head>
+<body>
+<header class="top">
+  <h1>Tính lương gross – net và thuế thưởng Tết 2027</h1>
+  <p>Theo biểu thuế 5 bậc và mức đóng bảo hiểm mới. Số bạn nhập chỉ được tính ngay trên máy này, không gửi đi đâu.</p>
+</header>
+
+<main>
+<div class="desk">
+  <form id="form" autocomplete="off" novalidate>
+    <fieldset class="modes">
+      <legend>Bạn muốn tính gì?</legend>
+      <label><input type="radio" name="mode" value="g2n" checked><span>Gross ra net</span></label>
+      <label><input type="radio" name="mode" value="n2g"><span>Net ra gross</span></label>
+      <label><input type="radio" name="mode" value="bonus"><span>Thưởng Tết</span></label>
+    </fieldset>
+
+    <div class="field">
+      <label for="salary" id="salaryLabel">Lương gross mỗi tháng</label>
+      <div class="money"><input id="salary" type="text" inputmode="numeric" value="45.000.000" aria-describedby="salaryNote" maxlength="40"><span aria-hidden="true">đồng</span></div>
+      <p class="note" id="salaryNote" aria-live="polite"></p>
+    </div>
+
+    <div class="field" id="bonusField" hidden>
+      <label for="bonus">Thưởng trả cùng tháng lương</label>
+      <div class="money"><input id="bonus" type="text" inputmode="numeric" value="45.000.000" aria-describedby="bonusNote" maxlength="40"><span aria-hidden="true">đồng</span></div>
+      <p class="note" id="bonusNote" aria-live="polite"></p>
+    </div>
+
+    <div class="pair">
+      <div class="field">
+        <label for="region">Vùng lương</label>
+        <select id="region"><option value="1">Vùng I</option><option value="2">Vùng II</option><option value="3">Vùng III</option><option value="4">Vùng IV</option></select>
+      </div>
+      <div class="field">
+        <label for="deps">Người phụ thuộc</label>
+        <select id="deps"><option value="0">0 người</option><option value="1">1 người</option><option value="2">2 người</option><option value="3">3 người</option><option value="4">4 người</option><option value="5">5 người</option><option value="6">6 người</option><option value="7">7 người</option><option value="8">8 người</option><option value="9">9 người</option><option value="10">10 người</option><option value="11">11 người</option><option value="12">12 người</option><option value="13">13 người</option><option value="14">14 người</option><option value="15">15 người</option></select>
+      </div>
+    </div>
+
+    <details id="more">
+      <summary><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Tùy chọn khác<small id="moreSum"></small></span></summary>
+      <div class="field">
+        <label for="period">Thời điểm trả lương</label>
+        <select id="period"><option value="2026H2">Tháng 7 đến 12/2026</option><option value="2027" selected>Từ 01/01/2027</option></select>
+      </div>
+      <fieldset class="field">
+        <legend>Công ty đóng bảo hiểm trên</legend>
+        <label class="line"><input type="radio" name="base" value="full" checked>Toàn bộ lương gross</label>
+        <label class="line"><input type="radio" name="base" value="custom">Mức khác, ghi trong hợp đồng</label>
+        <div id="baseField" hidden>
+          <label for="base">Mức lương đóng bảo hiểm</label>
+          <div class="money"><input id="base" type="text" inputmode="numeric" aria-describedby="baseNote" maxlength="40"><span aria-hidden="true">đồng</span></div>
+          <p class="note" id="baseNote" aria-live="polite"></p>
+        </div>
+      </fieldset>
+      <div class="field">
+        <label class="line"><input type="checkbox" id="employer">Tính cả chi phí công ty phải trả</label>
+        <div id="accField" hidden>
+          <label for="acc">Tháng trả lương trong năm 2027</label>
+          <select id="acc"><option value="5">Tháng 1</option><option value="3">Tháng 2 đến tháng 12</option></select>
+        </div>
+      </div>
+    </details>
+  </form>
+
+  <section class="slip" id="slip" aria-label="Kết quả">
+    <div id="empty" class="empty" hidden></div>
+    <div id="out">
+      <p class="tag" id="example">Đang là số ví dụ. Nhập số của bạn để tính lại.</p>
+      <p class="cap" id="heroLabel"></p>
+      <p class="hero" id="hero"></p>
+      <p class="sub" id="heroSub"></p>
+      <figure>
+        <figcaption id="figcap"></figcaption>
+        <div id="stairs"></div>
+        <div class="key" id="key" hidden><span><i class="k1"></i>Thuế của lương</span><span><i class="k2"></i>Thuế tăng thêm vì thưởng</span></div>
+      </figure>
+      <div id="tables"></div>
+      <p class="fine">Ước tính để tham khảo, cập nhật 28/12/2026. Chưa gồm phụ cấp miễn thuế, tiền làm thêm giờ, đoàn phí và khoản trừ riêng của công ty.</p>
+      <p class="fine print-only" id="printMeta"></p>
+      <div class="acts">
+        <button type="button" id="copy"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M7 6V3h10v11h-3M3 6h11v11H3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Sao chép</button>
+        <button type="button" id="print"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M5 8V2h10v6M5 14H2V8h16v6h-3M5 12h10v6H5z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>In phiếu</button>
+        <span id="status" role="status"></span>
+      </div>
+    </div>
+  </section>
+</div>
+<noscript><p class="noscript">Trang cần JavaScript để tính. Phần giải thích bên dưới vẫn đọc được.</p></noscript>
+
+<article>
+  <section>
+    <h2>Cách tính</h2>
+    <ol>
+      <li><b>Trừ bảo hiểm.</b> Người lao động đóng BHXH 8%, BHYT 1,5%, BHTN 1%. BHXH và BHYT tính trên tối đa 50.600.000 đồng. BHTN tính trên tối đa 20 lần lương tối thiểu vùng.</li>
+      <li><b>Trừ gia cảnh.</b> 15.500.000 đồng cho bản thân và 6.200.000 đồng cho mỗi người phụ thuộc đã đăng ký, tính theo tháng.</li>
+      <li><b>Tính thuế phần còn lại</b> theo từng bậc trong bảng dưới. Vượt bậc nào thì chỉ phần vượt chịu thuế suất cao hơn. Nếu không còn gì thì không phải nộp thuế.</li>
+      <li><b>Net</b> bằng gross trừ bảo hiểm, trừ thuế. Giảm trừ gia cảnh chỉ dùng để tính thuế, không bị lấy khỏi lương.</li>
+    </ol>
+    <div class="scroll" tabindex="0" role="region" aria-label="Biểu thuế 5 bậc"><table class="ref">
+      <caption>Biểu thuế thu nhập cá nhân với tiền lương, từ kỳ tính thuế 2026</caption>
+      <thead><tr><th scope="col">Thu nhập tính thuế tháng</th><th scope="col">Cả năm</th><th scope="col">Thuế suất</th></tr></thead>
+      <tbody><tr><td>Đến 10 triệu</td><td>Đến 120 triệu</td><td>5%</td></tr><tr><td>Trên 10 đến 30 triệu</td><td>Trên 120 đến 360 triệu</td><td>10%</td></tr><tr><td>Trên 30 đến 60 triệu</td><td>Trên 360 đến 720 triệu</td><td>20%</td></tr><tr><td>Trên 60 đến 100 triệu</td><td>Trên 720 đến 1.200 triệu</td><td>30%</td></tr><tr><td>Trên 100 triệu</td><td>Trên 1.200 triệu</td><td>35%</td></tr></tbody></table></div>
+    <div class="scroll" tabindex="0" role="region" aria-label="Lương tối thiểu vùng"><table class="ref">
+      <caption>Lương tối thiểu vùng theo tháng (đồng)</caption>
+      <thead><tr><th scope="col">Vùng</th><th scope="col">Đến 31/12/2026</th><th scope="col">Từ 01/01/2027</th></tr></thead>
+      <tbody><tr><td>I</td><td>5.310.000</td><td>5.700.000</td></tr><tr><td>II</td><td>4.730.000</td><td>5.080.000</td></tr><tr><td>III</td><td>4.140.000</td><td>4.450.000</td></tr><tr><td>IV</td><td>3.700.000</td><td>4.040.000</td></tr></tbody></table></div>
+  </section>
+
+  <section id="vidu">
+    <h2>Ví dụ: lương 45 triệu, thưởng Tết 45 triệu</h2>
+    <p>Vùng I, không có người phụ thuộc, đóng bảo hiểm trên toàn bộ lương, trả trong năm 2027.</p>
+    <h3>Tháng bình thường</h3>
+    <ul>
+      <li>Bảo hiểm: 3.600.000 + 675.000 + 450.000 = 4.725.000 đồng.</li>
+      <li>Thu nhập tính thuế: 45.000.000 − 4.725.000 − 15.500.000 = 24.775.000 đồng.</li>
+      <li>Thuế: 10.000.000 × 5% + 14.775.000 × 10% = 1.977.500 đồng.</li>
+      <li>Net: 45.000.000 − 4.725.000 − 1.977.500 = <b>38.297.500 đồng</b>.</li>
+    </ul>
+    <h3>Tháng có thưởng</h3>
+    <ul>
+      <li>Bảo hiểm giữ nguyên 4.725.000 đồng.</li>
+      <li>Thu nhập tính thuế: 24.775.000 + 45.000.000 = 69.775.000 đồng, lên tới bậc 30%.</li>
+      <li>Thuế: 500.000 + 2.000.000 + 6.000.000 + 2.932.500 = 11.432.500 đồng, tăng 9.455.000 đồng.</li>
+      <li>Thưởng còn lại: 45.000.000 − 9.455.000 = <b>35.545.000 đồng</b>. Cả tháng nhận 73.842.500 đồng.</li>
+    </ul>
+    <h3>Tính lại cả năm</h3>
+    <ul>
+      <li>Thu nhập tính thuế năm: 24.775.000 × 12 + 45.000.000 = 342.300.000 đồng.</li>
+      <li>Thuế năm: 120.000.000 × 5% + 222.300.000 × 10% = 28.230.000 đồng.</li>
+      <li>Đã bị trừ: 1.977.500 × 11 + 11.432.500 = 33.185.000 đồng.</li>
+      <li>Trừ dư, có thể được hoàn: <b>4.955.000 đồng</b>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Con số cả năm dựa trên giả định nào?</h2>
+    <p>Đây là ước tính, không phải số cơ quan thuế sẽ trả lại. Công cụ giả định:</p>
+    <ul>
+      <li>Bạn làm đủ 12 tháng ở một công ty, lương tháng nào cũng như nhau và chỉ có một khoản thưởng này.</li>
+      <li>Mức đóng bảo hiểm và số người phụ thuộc không đổi cả năm. Riêng năm 2026, nửa đầu năm có mức trần đóng bảo hiểm thấp hơn, nên người lương cao sẽ thấy lệch.</li>
+      <li>Không có thu nhập khác, không có khoản đóng góp từ thiện hay khoản giảm trừ khác.</li>
+    </ul>
+    <p>Nếu bạn nghỉ việc giữa năm, đổi lương hoặc đăng ký thêm người phụ thuộc, số được hoàn có thể khác nhiều. Nếu có thu nhập từ hai nơi, bạn có thể phải nộp thêm.</p>
+  </section>
+
+  <section>
+    <h2>Câu hỏi thường gặp</h2>
+    <h3>Thưởng Tết có bị trừ bảo hiểm không?</h3><p>Không. Tiền thưởng, kể cả lương tháng 13 trả dưới dạng thưởng, không tính vào tiền lương đóng BHXH, BHYT, BHTN. Khoản này chỉ chịu thuế thu nhập cá nhân, cộng chung với lương của tháng nhận tiền.</p><h3>Vì sao thưởng Tết bị trừ thuế nhiều vậy, có lấy lại được không?</h3><p>Vì công ty phải cộng thưởng vào lương tháng đó rồi tính theo biểu thuế tháng, nên thu nhập nhảy lên bậc cao. Khi quyết toán, thuế được tính lại trên cả năm và phần trừ dư có thể được hoàn hoặc bù trừ. Việc này không tự động: bạn cần ủy quyền cho công ty quyết toán, nếu đủ điều kiện, hoặc tự làm hồ sơ.</p><h3>Thưởng trả tháng 12 và trả tháng 1 khác nhau thế nào?</h3><p>Thu nhập được tính vào năm bạn nhận tiền. Thưởng nhận trong tháng 12/2026 thuộc kỳ quyết toán 2026, nhận trong tháng 1 hoặc tháng 2/2027 thuộc kỳ 2027. Thuế bị trừ ngay trong tháng thì tính theo cùng một biểu.</p><h3>Chọn vùng lương nào cho đúng?</h3><p>Chọn vùng nơi công ty hoặc chi nhánh bạn làm việc hoạt động, theo danh mục kèm nghị định lương tối thiểu. Trong công cụ này, vùng chỉ làm thay đổi mức trần đóng BHTN, tức là chỉ khác kết quả khi lương đóng bảo hiểm cao hơn 20 lần lương tối thiểu vùng.</p><h3>Vì sao kết quả lệch với phiếu lương của tôi?</h3><p>Thường do công ty đóng bảo hiểm trên mức lương khác lương gross, do có phụ cấp được miễn thuế, tiền làm thêm giờ, đoàn phí hoặc khoản khấu trừ khác. Hãy so từng dòng để tìm chỗ lệch. Nếu chỉ lệch vài đồng thì là do cách làm tròn.</p>
+  </section>
+
+  <section>
+    <h2>Công cụ này không tính</h2>
+    <ul>
+      <li>Người không cư trú tại Việt Nam.</li>
+      <li>Người không có hợp đồng lao động hoặc có hợp đồng dưới 3 tháng. Nhóm này bị khấu trừ thuế theo cách khác.</li>
+      <li>Phụ cấp, trợ cấp được miễn hoặc không tính thuế.</li>
+      <li>Phần tiền làm thêm giờ, làm đêm được miễn thuế.</li>
+      <li>Đoàn phí, kinh phí công đoàn, bảo hiểm tự nguyện, thử việc và lương hưu.</li>
+    </ul>
+    <p>Kết quả chỉ để tham khảo, không phải tư vấn thuế. Khi cần số chính xác, hãy hỏi phòng nhân sự hoặc cơ quan thuế.</p>
+  </section>
+
+  <section>
+    <h2>Căn cứ pháp lý</h2>
+    <p>Cập nhật 28/12/2026.</p>
+    <ul>
+      <li>Luật Thuế thu nhập cá nhân 109/2025/QH15, Điều 9: biểu thuế 5 bậc.</li>
+      <li>Nghị quyết 110/2025/UBTVQH15: mức giảm trừ gia cảnh.</li>
+      <li>Luật Bảo hiểm xã hội 41/2024/QH15: tỷ lệ đóng và mức trần BHXH.</li>
+      <li>Nghị định 188/2025/NĐ-CP: mức đóng BHYT. Luật Việc làm 74/2025/QH15: mức đóng và mức trần BHTN.</li>
+      <li>Nghị định 161/2026/NĐ-CP: mức 2.530.000 đồng dùng để tính trần BHXH, BHYT từ 01/07/2026.</li>
+      <li>Nghị định 293/2025/NĐ-CP và Nghị định 399/2026/NĐ-CP: lương tối thiểu vùng năm 2026 và từ 01/01/2027.</li>
+      <li>Nghị định 424/2026/NĐ-CP: công ty đóng quỹ tai nạn lao động, bệnh nghề nghiệp 0,3% từ 01/02 đến 31/12/2027. Trước đó là 0,5% theo Nghị định 58/2020/NĐ-CP.</li>
+    </ul>
+  </section>
+</article>
+</main>
+
+<footer>
+  <p>Liên kết tiếp thị: <a href="https://s.shopee.vn/3BA1q7hrAN" rel="sponsored noopener" target="_blank">mua sắm trên Shopee</a>. Tác giả có thể nhận hoa hồng nếu bạn mua hàng qua liên kết này.</p>
+  <div class="tip"><img src="qr.png" width="132" height="132" alt="Mã VietQR chuyển khoản tới NGUYỄN VĂN HIỀN"><p><b>Ủng hộ tác giả</b><br>Quét bằng ứng dụng ngân hàng.<br>Người nhận: NGUYỄN VĂN HIỀN</p></div>
+</footer>
+<script src="js/tax.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>
